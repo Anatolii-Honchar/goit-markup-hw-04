@@ -117,6 +117,12 @@ body {
 
 .main-section {
   background: #2e2f42;
+  background-image: linear-gradient(#2e2f42b2, #2e2f42b2),
+    url("../images/people-office.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  max-width: 1440px;
+  margin: 0 auto;
   padding-top: 188px;
   padding-bottom: 188px;
 }
@@ -164,7 +170,7 @@ body {
 .features-section {
   padding-top: 120px;
   padding-bottom: 120px;
-  background: #f4f4fd;
+  background: #ffffff;
 }
 
 .visually-hidden {
@@ -188,6 +194,18 @@ body {
 
 .features-item {
   width: calc((100% - 72px) / 4);
+}
+
+.features-icon-wrapper {
+  border: 1px solid #8e8f99;
+  border-radius: 4px;
+  width: 264px;
+  height: 112px;
+  background: #f4f4fd;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 8px;
 }
 
 .features-subtitle {
@@ -275,7 +293,7 @@ body {
 .portfolio-section {
   padding-top: 120px;
   padding-bottom: 120px;
-  background: #f4f4fd;
+  background: #ffffff;
 }
 
 .portfolio-title {
