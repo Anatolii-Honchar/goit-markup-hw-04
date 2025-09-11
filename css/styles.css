@@ -254,9 +254,8 @@ body {
 
 .team-item {
   border-radius: 0 0 4px 4px;
-  padding: 0px 0px 32px;
   width: 264px;
-  height: 380px;
+
   background: #fff;
   box-shadow: 0 2px 1px 0 rgba(46, 47, 66, 0.08),
     0 1px 1px 0 rgba(46, 47, 66, 0.16), 0 1px 6px 0 rgba(46, 47, 66, 0.08);
@@ -264,7 +263,7 @@ body {
 }
 
 .team-info {
-  padding: 32px 0;
+  margin: 32px 16px;
 }
 
 .team-name {
@@ -287,6 +286,31 @@ body {
   letter-spacing: 0.02em;
   color: #434455;
   text-align: center;
+}
+
+.team-social-list {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.team-social-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  padding: 12px;
+  background-color: #4d5ae5;
+  cursor: pointer;
+}
+
+.team-icon {
+  fill: #f4f4fd;
+}
+
+.team-social-icon:hover {
+  background-color: #404bbf;
 }
 
 /*--------- Portfolio section ---------*/
@@ -315,6 +339,38 @@ body {
 }
 
 .portfolio-list .portfolio-item {
+  background: #fff;
+}
+
+.portfolio-image-wrapper {
+  position: relative;
+  overflow: hidden;
+}
+
+.portfolio-description {
+  padding: 40px 32px 164px;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  color: #f4f4fd;
+  background-color: #4d5ae5;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  transform: translatey(100%);
+}
+
+.portfolio-item:hover .portfolio-description {
+  transform: translatey(0);
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.portfolio-item:hover {
+  box-shadow: 0 2px 1px 0 rgba(46, 47, 66, 0.08),
+    0 1px 1px 0 rgba(46, 47, 66, 0.16), 0 1px 6px 0 rgba(46, 47, 66, 0.08);
   background: #fff;
 }
 
@@ -367,4 +423,37 @@ body {
   letter-spacing: 0.02em;
   color: #f4f4fd;
   max-width: 264px;
+}
+
+.footer-social-list {
+  display: flex;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.footer-social-icon {
+  padding: 8px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #4d5ae5;
+  cursor: pointer;
+}
+
+.footer-icon {
+  fill: #f4f4fd;
+}
+
+.footer-wrapper {
+  display: flex;
+  justify-content: flex-start;
+  align-items: baseline;
+}
+
+.footer-logo-about {
+  margin-right: 120px;
+}
+
+.footer-social-icon:hover {
+  background-color: #31d0aa;
 }
