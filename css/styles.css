@@ -340,7 +340,8 @@ body {
   fill: #f4f4fd;
 }
 
-.team-social-icon-link:hover {
+.team-social-icon-link:hover,
+.team-social-icon-link:focus {
   background-color: #404bbf;
 }
 
