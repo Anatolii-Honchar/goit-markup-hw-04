@@ -487,7 +487,6 @@ body {
 
 .footer-wrapper {
   display: flex;
-  justify-content: flex-start;
   align-items: baseline;
 }
 
